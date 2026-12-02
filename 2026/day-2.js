@@ -12,6 +12,7 @@ const part_1 = (p_raw, debug) => {
   const dst = (from, to) => {
     let p1 = wo[from];
     let p2 = wo[to];
+    // -1/+1 is a trick for same-color distance to compute `WAYPOINTS.length` instead of 0
     return ((WAYPOINTS.length + (p2 - p1 - 1)) % WAYPOINTS.length) + 1;
   };
   for (let i = 0; i < p.length - 1; i++) {
