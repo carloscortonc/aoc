@@ -44,7 +44,9 @@ execute(async () => {
     .then((r) => r.text())
     .then((raw) => raw.replace(/\n$/, "").split("\n"));
 
-  const r = solver(i);
+  const part_1 = solver(i);
+  const part_2 = solver([i.join("")]);
 
-  console.log("Part 1: ", r);
+  console.log("Part 1: ", part_1);
+  console.log("Part 2: ", part_2);
 });
